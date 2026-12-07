@@ -3,8 +3,7 @@ title: "Preview Image Fidelity Across Six Publishing Platforms"
 date: 2026-07-26
 permalink: /posts/2026/07/preview-image-fidelity/
 citation_author: "Jin, Z."
-pdf: /files/preview-image-fidelity-jin-2026.pdf
-authors: "Zhengqian Jin<sup>1,*</sup>"
+authors: "Zhengqian Jin"
 read_time: false
 summary: "Six publishers, one question: what image actually reaches a social preview card, and at what resolution? Presence of an og:image is not the same thing as a legible card — and the four ways it fails need four different fixes."
 description: "An opinion piece on Open Graph metadata quality in scholarly publishing: measured preview-image dimensions, aspect ratios and declared card types across ACS, Nature, Cell Press, Wiley, RSC and arXiv."
@@ -16,23 +15,6 @@ tags:
   - Metadata
   - Open Graph
 ---
-
-<p class="affiliation" markdown="0">
-  <sup>1</sup> National Innovation Platform (Center) for Industry–Education Integration of Energy
-  Storage Technology, School of Chemistry, Engineering Research Center of Energy Storage
-  Materials and Devices, State Key Laboratory for Electrical Insulation and Power Equipment,
-  Xi&rsquo;an Jiaotong University, Xi&rsquo;an 710049, China<br>
-  <sup>*</sup> Corresponding author: <a href="mailto:omwtbarca@gmail.com">omwtbarca@gmail.com</a>
-</p>
-
-<div class="notice" markdown="1">
-**Cite as:** Z. Jin, *Preview Image Fidelity Across Six Publishing Platforms*,
-2026, <https://jingshengluo.github.io/posts/2026/07/preview-image-fidelity/>
-</div>
-
-<div class="btn-row" markdown="0">
-  <a class="btn btn--accent" href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">Download PDF</a>
-</div>
 
 ## I. Background and Scope
 
@@ -112,3 +94,5 @@ The author declares no conflict of interest.
   <li>H. Van de Sompel, M. Nelson. Reminiscing about 15 years of interoperability efforts. <i>D-Lib Mag.</i> <b>21</b> (2015). <a href="https://doi.org/10.1045/november2015-vandesompel">doi:10.1045/november2015-vandesompel</a></li>
   <li>M. D. Wilkinson <i>et al.</i> The FAIR Guiding Principles for scientific data management and stewardship. <i>Sci. Data</i> <b>3</b>, 160018 (2016). <a href="https://doi.org/10.1038/sdata.2016.18">doi:10.1038/sdata.2016.18</a></li>
 </ol>
+
+**Cite as:** Z. Jin, *Preview Image Fidelity Across Six Publishing Platforms*, 2026, [https://jingshengluo.github.io/posts/2026/07/preview-image-fidelity/](https://jingshengluo.github.io/posts/2026/07/preview-image-fidelity/)
